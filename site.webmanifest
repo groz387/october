@@ -1,0 +1,15 @@
+{
+  "name": "Lahic Guest House by Rustam",
+  "short_name": "Lahic Guest House",
+  "description": "A family guest house in the mountains of Lahıc, Azerbaijan.",
+  "lang": "en",
+  "start_url": "/en/",
+  "display": "standalone",
+  "background_color": "#F3EDE2",
+  "theme_color": "#F3EDE2",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
